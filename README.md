@@ -2,7 +2,7 @@
 
 This repository contains curated analytics projects that demonstrate R, SQL, statistical modeling, database design, and business recommendation skills.
 
-The portfolio is framed around operational decision support: using analysis to clarify pricing, promotion, segmentation, profitability, and reporting questions that would otherwise require manual interpretation across messy or incomplete business information.
+The portfolio is framed around operational decision support: using analysis to clarify pricing, promotion, segmentation, profitability, and reporting questions that would otherwise require manual interpretation across incomplete or disconnected business information.
 
 ## Projects
 
@@ -38,7 +38,7 @@ Folder: `portfolio-projects/consumer-segmentation-pca-r`
 
 ### SQL Database Design Portfolio
 
-Shows MySQL query development, relational modeling, data warehouse design, ETL-style transformations, and business reporting queries that turn scattered operational data into structured reporting outputs.
+Shows MySQL query development, relational modeling, data warehouse design, ETL-style transformations, and business reporting queries that turn operational data from several sources into structured reporting outputs.
 
 Folder: `portfolio-projects/sql-database-design-portfolio`
 
@@ -52,6 +52,5 @@ Instructor prompts, packaged classroom materials, and older submitted PDFs are i
 
 This portfolio focuses on R/SQL analytics work from coursework. For applied AI and workflow-automation projects, see:
 
-- [Coverage Clarity](https://github.com/Tondie-HSPI/Coverage-Clarity) — AI-assisted insurance document review and decision-support workflow.
-- [Northbridge Policy Assistant](https://github.com/Tondie-HSPI/northbridge-policy-assistant) — controlled RAG-based policy assistant with source grounding and escalation boundaries.
-- [Role-Aware AI Orchestration](https://github.com/Tondie-HSPI/Role-Aware-AI-Orchestration) — architectural framework for governed, role-aware AI systems.
+- [Northbridge Policy Assistant](https://github.com/Tondie-HSPI/northbridge-policy-assistant): controlled RAG-based policy assistant with source grounding and escalation boundaries.
+- [Role-Aware AI Orchestration](https://github.com/Tondie-HSPI/Role-Aware-AI-Orchestration): architectural framework for governed, role-aware AI systems.
